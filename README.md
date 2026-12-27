@@ -19,6 +19,8 @@ setpoint, and opens it in a window.
 
 ![Altitude and setpoint over one flight](flight_plot.png)
 
+https://github.com/user-attachments/assets/d87eea7a-d386-4f3f-9252-6573aef29099
+
 ## Requirements
 
 - Python 3 with `pymavlink` and `matplotlib`
